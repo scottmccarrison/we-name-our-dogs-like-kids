@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>We Name Our Dogs Like Kids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg:        #FAF5EE;
+      --ink:       #2B2622;
+      --ink-soft:  #6B655F;
+      --coral:     #E87461;
+      --coral-dk:  #C95A48;
+      --blue:      #6B8896;
+      --blue-dk:   #4F6B78;
+      --rule:      #E8DFD2;
+      --measure:   42rem;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 18px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    main {
+      max-width: 56rem;
+      margin: 0 auto;
+      padding: 5rem 1.75rem 4rem;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 5.2vw, 4.3rem);
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      color: var(--ink);
+    }
+
+    .deck {
+      font-size: 1.18rem;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      max-width: var(--measure);
+      margin: 0 0 2.5rem;
+      font-style: italic;
+    }
+
+    .byline {
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      margin-bottom: 3.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    p {
+      max-width: var(--measure);
+      margin: 0 0 1.4em;
+    }
+
+    figure {
+      margin: 3rem 0;
+      padding: 0;
+    }
+
+    figure img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    figcaption {
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      font-style: italic;
+      text-align: center;
+      max-width: var(--measure);
+      margin: 0.75rem auto 0;
+    }
+
+    .pullquote {
+      font-family: "Inter", sans-serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--ink);
+      border-left: 3px solid var(--coral-dk);
+      padding: 0.25rem 0 0.25rem 1.25rem;
+      margin: 2.5rem 0 2.5rem -0.25rem;
+      max-width: var(--measure);
+    }
+
+    footer {
+      max-width: var(--measure);
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    footer h3 {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      margin: 0 0 0.6rem;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.25rem;
+    }
+
+    footer li {
+      margin-bottom: 0.3rem;
+    }
+
+    footer strong {
+      color: var(--ink);
+    }
+
+    @media (max-width: 640px) {
+      main { padding: 3rem 1.25rem 2.5rem; }
+      h1 { font-size: 2.2rem; }
+      .deck { font-size: 1.05rem; }
+    }
+
+    @media print {
+      @page {
+        size: letter;
+        margin: 0.5in 0.6in;
+      }
+      html, body {
+        background: var(--bg);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        font-size: 11pt;
+      }
+      main {
+        max-width: none;
+        padding: 0;
+      }
+      h1 {
+        font-size: 30pt;
+        page-break-after: avoid;
+      }
+      .deck {
+        font-size: 13pt;
+        margin-bottom: 1.25rem;
+      }
+      .byline { margin-bottom: 1.5rem; padding-bottom: 0.75rem; }
+      p, li, figcaption {
+        font-size: 11pt;
+        line-height: 1.45;
+        orphans: 3;
+        widows: 3;
+      }
+      p { margin-bottom: 1rem; }
+      figure {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin: 1.25rem auto;
+        max-width: 6.5in;
+      }
+      figure img { max-width: 100%; height: auto; }
+      figcaption { font-size: 9pt; margin-top: 0.35rem; }
+      .pullquote {
+        font-size: 14pt;
+        margin: 1.5rem 0;
+        page-break-inside: avoid;
+      }
+      footer {
+        page-break-inside: avoid;
+        font-size: 9pt;
+        margin-top: 2rem;
+      }
+      footer h3 { font-size: 9pt; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <div class="eyebrow">A Pittsburgh data story</div>
+  <h1>We Name Our Dogs Like Kids</h1>
+  <p class="deck">
+    Allegheny County registered 1.7 million dog licenses between 2007 and 2026.
+    The names are a cultural x-ray.
+  </p>
+  <div class="byline">
+    By Scott McCarrison &middot; The Art of Data Visualization, University of Pittsburgh
+  </div>
+
+  <p>
+    I am a millennial and it feels like all of my friends have pets that they treat like kids.
+    Vet visits like well visits. A luxury vet opened in a strip mall near me. Inside it feels
+    like your own living room. Everyone has pet insurance. Friends who are not married, may
+    never be, rearrange their lives around puppies. I decided to confirm my experience and dug
+    into Allegheny County&rsquo;s dog license data. 1.7 million dogs over 18 years. My own zip,
+    15025, has registered nearly 30,000 of them. What stood out was not the count. It was the
+    names.
+  </p>
+
+  <figure>
+    <img src="out_map.png" alt="Choropleth map of Allegheny County showing dog density by zip code. Scott's zip 15025 is highlighted in coral." />
+    <figcaption>
+      Where 1.7 million dogs live. Darker zips have more registrations.
+      City of Pittsburgh licenses dogs separately and is not in this data.
+    </figcaption>
+  </figure>
+
+  <p>
+    In 2008, the Pittsburgh top 20 included Shadow, Lucky, Jake, Cody, Toby, Angel, and Abby.
+    Solid. Familiar. Eighteen years later, all of them had dropped out. Most never ranked as
+    baby names. Meanwhile, Luna went from #247 to #4, the biggest climb on the list. Cooper,
+    Charlie, Tucker, Sophie, Zoey, Penny, and Rosie all joined the top 20. Most rank in the
+    SSA top 500 baby names. Classic dog names. Gone. They had to make room for a new era of
+    baby names. Except Buddy, still hanging on at #8.
+  </p>
+
+  <figure>
+    <img src="out_slope.png" alt="Slope chart of Pittsburgh's steepest climbers and fallers. Luna climbed from #247 to #4. Classic names like Shadow and Lucky fell out of the top 20." />
+    <figcaption>
+      The climbers are baby names. The fallers are not. Luna&rsquo;s +243-rank climb is the
+      single biggest shift in the dataset.
+    </figcaption>
+  </figure>
+
+  <p>
+    Zoom out, and the pattern holds. In 2008, 9.2 percent of Pittsburgh dogs had names in the
+    SSA top 200 baby names. By 2026, nearly 16 percent did. The trend is unmistakable. At the same
+    time, Americans more than tripled what we spend on pets, from roughly 43 billion dollars in
+    2008 to 152 billion in 2024. Pet insurance enrollment grew 20 percent a year since 2020.
+    The fastest-growing categories look the most like human healthcare, daycare, and grooming.
+    Over the same window, US birth rates fell in most years, and the median age of a first-time
+    mother rose from 25 to 27. The trends run in parallel.
+  </p>
+
+  <figure>
+    <img src="out_timeseries.png" alt="Line chart showing the share of Pittsburgh dogs with SSA top-200 baby names from 2008 to 2026, climbing from 9.2% to 15.7%." />
+    <figcaption>
+      Pittsburgh&rsquo;s dogs have been drifting toward the human baby-name charts for almost
+      two decades.
+    </figcaption>
+  </figure>
+
+  <blockquote class="pullquote">
+    The urge to nurture did not disappear. It redirected to what we could afford.
+  </blockquote>
+
+  <p>
+    Pittsburgh&rsquo;s dog license registry is not supposed to be a cultural document. It
+    became one anyway. Millennials were handed a checklist when we were young: stable job,
+    house, marriage, kids. We watched this checklist deteriorate right in our hands. The urge
+    to nurture did not disappear. It redirected to what we could afford. Buddy is the only
+    classic dog name still in the top 10. His neighbors are Luna, Cooper, and Charlie. They
+    are on my street, in 15025. It is a generation figuring out how to build family from what
+    the moment allows: an apartment, a paycheck, and something to come home to.
+    <strong>That is not failure. That is adaptation.</strong>
+  </p>
+
+  <figure>
+    <img src="out_wordcloud.png" alt="Word cloud of the top 100 Pittsburgh dog names, 2023-2025. 43 are also in the SSA top 500 baby names (blue). The rest are coral." />
+    <figcaption>
+      43 of the top 100 current dog names are also in the SSA top 500 baby names.
+      Including 9 of the top 10. Buddy, the one coral holdout, still ranks #8.
+    </figcaption>
+  </figure>
+
+  <footer>
+    <h3>Sources</h3>
+    <ul>
+      <li><strong>Dog licenses:</strong> Western Pennsylvania Regional Data Center, Allegheny County Treasurer Dog Licenses 2007-2026</li>
+      <li><strong>Baby names:</strong> US Social Security Administration, <code>yob*.txt</code> files, 2020 used as reference year</li>
+      <li><strong>Pet industry spending:</strong> American Pet Products Association (APPA) National Pet Owners Survey, 2024 figures</li>
+      <li><strong>Pet insurance:</strong> North American Pet Health Insurance Association (NAPHIA), 2024 State of the Industry</li>
+      <li><strong>Birth rate and age of first-time mother:</strong> CDC NCHS Vital Statistics, National Center for Health Statistics Data Brief 418</li>
+    </ul>
+    <h3>Colophon</h3>
+    <p style="font-size:0.82rem;">
+      Typeset in Inter. Figures built in Python (matplotlib, wordcloud, geopandas).
+      Final assembly in HTML and CSS. Source code at
+      <a href="https://github.com/scottmccarrison/we-name-our-dogs-like-kids" style="color:var(--ink); text-decoration:underline;">github.com/scottmccarrison/we-name-our-dogs-like-kids</a>.
+    </p>
+  </footer>
+
+</main>
+</body>
+</html>

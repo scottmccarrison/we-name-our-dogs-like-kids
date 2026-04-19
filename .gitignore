@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Large / regeneratable data
+dog_licenses_all.csv
+ssa_names/
+names.zip
+
+# Fonts (downloaded separately)
+fonts/inter/
+fonts/inter.zip
+fonts/*.ttf
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
